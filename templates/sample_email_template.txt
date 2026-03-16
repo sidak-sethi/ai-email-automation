@@ -1,0 +1,41 @@
+<p>Respected Sir/Ma'am,</p>
+
+<p>I'm Sidak Singh from the <strong>Fraternity of Young Innovators (FYI)</strong> at VIT Chennai, a student-led club with 200+ active members and an extended reach of 25,000+, dedicated to curating impactful events around Entrepreneurship, Unconventional Careers, and Mental Well-being.</p>
+
+<!-- Personalized content goes here -->
+{personalized_content}
+
+<p>We're excited to invite you to partner with us for <strong>UnwindFYI'25</strong>, a 3-day flagship event tentatively scheduled for 6th–8th August, centered around mental health awareness and entrepreneurship. The event aims to spark meaningful conversations, foster an innovation-driven mindset, and empower young individuals.</p>
+
+<p>The final day will feature a Speaker Session, headlined by a renowned public figure who has significantly contributed to the fields of mental health and/or entrepreneurship. We expect a dynamic audience of 1000+ students and educators from across the campus.</p>
+
+<hr style="border: 1px solid #ddd; margin: 20px 0;">
+
+<p><strong>Some of our past guests at FYI Events:</strong></p>
+
+<ul style="margin: 10px 0; padding-left: 20px;">
+<li>Rohan Gujral (Comedian)</li>
+<li>Gini (Singer & Indie Artist)</li>
+<li>Sandeep Jain</li>
+<li>Gommaboy (Comedian & Content Creator)</li>
+<li>Bupinder Madaan (Founder, Theka Coffee)</li>
+<li>Nirbhik Datta (Mentalist)</li>
+<li>Sharadha Khapra</li>
+</ul>
+
+<!-- Why Partner section -->
+<p><strong>Why Partner with {company_name} at UnwindFYI'25?</strong></p>
+
+<ul style="margin: 10px 0; padding-left: 20px;">
+<li>Align your brand with a student-led initiative promoting mental health awareness and entrepreneurship</li>
+<li>Engage with 10,000+ students and a wider community of 25K+ online</li>
+<li>Benefit from extensive visibility through social media, stage mentions, and campus-wide promotions</li>
+</ul>
+
+<p>We would love to connect for a quick call or meeting to explore how we can make this partnership meaningful.</p>
+
+<hr style="border: 1px solid #ddd; margin: 20px 0;">
+
+<p>Sincerely,<br>
+<strong>Sidak Singh</strong><br>
+Team FYI</p> 
